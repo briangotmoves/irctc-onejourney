@@ -2463,7 +2463,7 @@
 
 .loginBackdrop {
   align-items: center;
-  background: rgb(15 28 25 / 0.46);
+  background: rgb(15 28 25 / 0.22);
   display: flex;
   inset: 0;
   justify-content: center;
@@ -2474,13 +2474,14 @@
 
 .loginSheet {
   background: #ffffff;
-  border-radius: 10px;
-  box-shadow: 0 28px 80px rgb(15 28 25 / 0.34);
+  border: 1px solid rgb(33 61 119 / 0.08);
+  border-radius: 12px;
+  box-shadow: 0 24px 70px rgb(15 28 25 / 0.22);
   display: grid;
-  gap: 18px;
-  max-width: 720px;
-  padding: 22px;
-  width: min(100%, 720px);
+  gap: 24px;
+  max-width: 880px;
+  padding: 26px 28px 24px;
+  width: min(100%, 880px);
 }
 
 .loginHero {
@@ -2490,50 +2491,59 @@
   grid-template-columns: auto minmax(0, 1fr) auto;
 }
 
+.loginHero .eyebrow {
+  color: var(--ink);
+  font-size: 15px;
+  margin-bottom: 3px;
+}
+
 .loginHero h2,
 .loginHero p {
   margin: 0;
 }
 
 .loginHero h2 {
-  font-size: 26px;
+  font-size: 36px;
   line-height: 1.08;
-  margin-top: 4px;
+  margin-top: 0;
 }
 
 .loginHero p {
   color: var(--muted);
+  font-size: 16px;
   line-height: 1.55;
+  margin-top: 8px;
+  max-width: 640px;
 }
 
 .loginGrid {
   align-items: start;
   display: grid;
-  gap: 18px;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.52fr);
+  gap: 30px;
+  grid-template-columns: minmax(0, 1.8fr) minmax(220px, 0.72fr);
 }
 
 .loginForm {
   display: grid;
-  gap: 12px;
+  gap: 14px;
 }
 
 .loginForm label {
-  color: var(--muted);
+  color: var(--ink);
   display: grid;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 800;
-  gap: 7px;
+  gap: 8px;
 }
 
 .loginInput {
-  background: #fbfcff;
-  border: 1px solid var(--line-strong);
+  background: #ffffff;
+  border: 1.5px solid var(--brand-line);
   border-radius: 8px;
   color: var(--ink);
-  min-height: 46px;
+  min-height: 52px;
   outline: 0;
-  padding: 11px 12px;
+  padding: 12px 14px;
 }
 
 .loginInput:focus-visible {
@@ -2545,8 +2555,10 @@
   align-items: center;
   color: var(--ink) !important;
   display: flex !important;
-  font-weight: 650 !important;
-  gap: 9px !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  gap: 10px !important;
+  margin-top: 2px;
 }
 
 .rememberRow input {
@@ -2557,26 +2569,29 @@
 
 .loginForm .primary {
   justify-self: stretch;
+  min-height: 58px;
+  border-radius: 8px;
+  font-size: 18px;
   width: 100%;
 }
 
 .loginAssurance {
   background: var(--brand-soft);
   border: 1px solid var(--brand-line);
-  border-radius: 8px;
+  border-radius: 10px;
   display: grid;
-  gap: 10px;
-  padding: 14px;
+  gap: 14px;
+  padding: 18px 20px;
 }
 
 .loginAssurance span {
   align-items: center;
   color: var(--brand);
   display: grid;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 800;
-  gap: 4px;
-  grid-template-columns: 18px minmax(0, 1fr);
+  gap: 8px;
+  grid-template-columns: 16px minmax(0, 1fr);
 }
 
 .loginAssurance span::before {
@@ -2595,13 +2610,14 @@
   flex-wrap: wrap;
   gap: 10px;
   justify-content: space-between;
-  padding-top: 14px;
+  padding: 14px 0 0;
 }
 
 .loginTextButton {
   background: transparent;
   border: 0;
   color: var(--brand);
+  font-size: 16px;
   font-weight: 850;
   padding: 8px 0;
 }
@@ -2645,9 +2661,10 @@
 .closeButton {
   background: transparent;
   border: 0;
-  color: var(--muted);
+  color: var(--ink);
+  font-size: 16px;
   font-weight: 850;
-  padding: 8px;
+  padding: 4px 0;
 }
 
 .onboardingBody {
