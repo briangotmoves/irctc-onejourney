@@ -1,0 +1,3956 @@
+.product {
+  --brand: #213d77;
+  --brand-dark: #172b55;
+  --brand-soft: #eef4ff;
+  --brand-line: #bed0f4;
+  --ink: #222222;
+  --muted: #5e6865;
+  --soft: #737b78;
+  --line: #dddddd;
+  --line-strong: #c4ccc8;
+  --paper: #ffffff;
+  --wash: #f7f7f7;
+  --night: #16211f;
+  --teal: #0b6f8f;
+  --amber: #e7b75f;
+  --rail-red: #e4564c;
+  --rail-red-soft: #fff0ee;
+  --danger-wash: #fff2f4;
+  --warning-wash: #fff8eb;
+  background:
+    linear-gradient(180deg, #ffffff 0, #ffffff 96px, transparent 96px),
+    var(--wash);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.siteHeader {
+  background: rgb(255 255 255 / 0.96);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.headerInner {
+  align-items: center;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(220px, 1fr) auto minmax(220px, 1fr);
+  margin: 0 auto;
+  max-width: 1280px;
+  min-height: 74px;
+  padding: 0 32px;
+}
+
+.logoButton {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  display: inline-flex;
+  gap: 11px;
+  justify-self: start;
+  min-width: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.logoMark {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  display: inline-flex;
+  flex: 0 0 auto;
+  height: 42px;
+  justify-content: center;
+  padding: 0;
+  width: 70px;
+}
+
+.irctcLogoSvg {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.logoText {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+
+.logoText strong {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  font-size: 18px;
+  line-height: 1.05;
+}
+
+.irctcWord {
+  color: var(--brand);
+}
+
+.productWord {
+  color: var(--ink);
+}
+
+.logoTagline {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.nav {
+  align-items: center;
+  background: #f7f8f6;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+  padding: 4px;
+}
+
+.navButton {
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 750;
+  min-height: 36px;
+  padding: 8px 13px;
+  white-space: nowrap;
+}
+
+.navButton:hover,
+.navButtonActive {
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(15 28 25 / 0.08);
+  color: var(--ink);
+}
+
+.headerActions {
+  align-items: center;
+  display: inline-flex;
+  gap: 10px;
+  justify-self: end;
+}
+
+.guideButton {
+  background: var(--night);
+  border: 1px solid var(--night);
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  min-height: 38px;
+  padding: 8px 14px;
+}
+
+.loginButton {
+  align-items: center;
+  background: var(--brand);
+  border: 1px solid var(--brand);
+  border-radius: 999px;
+  color: #ffffff;
+  display: inline-flex;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 850;
+  min-height: 38px;
+  padding: 8px 14px;
+  transition:
+    background 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.loginButton:hover {
+  background: var(--brand-dark);
+  box-shadow: 0 8px 20px rgb(33 61 119 / 0.18);
+  transform: translateY(-1px);
+}
+
+.loginButtonSignedIn {
+  background: var(--brand-soft);
+  border-color: var(--brand-line);
+  color: var(--brand);
+}
+
+.loginButtonSignedIn:hover {
+  background: #ffffff;
+  color: var(--brand-dark);
+}
+
+.userIcon {
+  height: 17px;
+  width: 17px;
+}
+
+.languageSwitch {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  display: inline-flex;
+  gap: 3px;
+  padding: 4px;
+}
+
+.languageButton {
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 800;
+  min-height: 34px;
+  padding: 7px 12px;
+}
+
+.languageButtonActive {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.languageSwitchCompact .languageButton {
+  min-width: 34px;
+  padding: 7px 9px;
+}
+
+.searchBar {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  box-shadow: 0 12px 30px rgb(25 31 30 / 0.12);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(112px, 1fr)) 50px;
+  margin: 0 auto 18px;
+  max-width: 880px;
+  overflow: hidden;
+}
+
+.mobileSearchPill {
+  display: none !important;
+}
+
+.searchBar button {
+  background: transparent;
+  border: 0;
+  border-right: 1px solid var(--line);
+  display: grid;
+  gap: 2px;
+  min-height: 62px;
+  padding: 12px 20px;
+  text-align: left;
+}
+
+.searchBar button:hover {
+  background: #f7f8f6;
+}
+
+.searchBar span {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.searchBar strong {
+  color: var(--soft);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.searchAction {
+  align-items: center;
+  background: var(--brand) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  display: inline-flex !important;
+  height: 42px;
+  justify-content: center;
+  margin-right: 10px;
+  min-height: 42px !important;
+  padding: 0 !important;
+  width: 42px;
+}
+
+.searchAction::before {
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  content: "";
+  height: 12px;
+  position: relative;
+  width: 12px;
+}
+
+.searchAction::after {
+  background: #ffffff;
+  content: "";
+  height: 8px;
+  margin-left: -2px;
+  margin-top: 14px;
+  transform: rotate(45deg);
+  width: 2px;
+}
+
+.searchActionLabel {
+  display: none;
+}
+
+.main {
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: 32px;
+}
+
+.mobileBottomNav {
+  display: none;
+}
+
+.progressTracker {
+  bottom: 20px;
+  display: grid;
+  gap: 12px;
+  justify-items: end;
+  position: fixed;
+  right: 20px;
+  /* below dialog backdrops (30+) so help/login sheets cover it */
+  z-index: 25;
+}
+
+.progressFab {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  box-shadow: 0 10px 26px rgb(15 28 25 / 0.2);
+  cursor: pointer;
+  display: grid;
+  height: 60px;
+  padding: 0;
+  place-items: center;
+  position: relative;
+  transition: transform 0.15s ease;
+  width: 60px;
+}
+
+.progressFab:hover {
+  transform: translateY(-2px);
+}
+
+.progressFab:focus-visible,
+.progressClose:focus-visible {
+  outline: 3px solid var(--brand-line);
+  outline-offset: 2px;
+}
+
+.progressMascot {
+  height: 34px;
+  width: 34px;
+}
+
+.progressBadge {
+  background: var(--brand);
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  min-width: 22px;
+  padding: 1px 6px;
+  position: absolute;
+  right: -6px;
+  top: -4px;
+}
+
+.progressBadge[data-attention="true"] {
+  background: var(--amber);
+  color: var(--ink);
+}
+
+.progressCard {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 18px 44px rgb(15 28 25 / 0.18);
+  display: grid;
+  gap: 10px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  padding: 16px;
+  width: min(300px, calc(100vw - 32px));
+}
+
+.progressCardHead {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+}
+
+.progressCardHead strong {
+  color: var(--ink);
+  flex: 1;
+  font-size: 15px;
+}
+
+.progressCardHead span {
+  color: var(--soft);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.progressClose {
+  background: none;
+  border: 0;
+  color: var(--soft);
+  cursor: pointer;
+  display: grid;
+  height: 28px;
+  padding: 4px;
+  place-items: center;
+  width: 28px;
+}
+
+.progressClose svg {
+  height: 16px;
+  width: 16px;
+}
+
+.ticketList {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ticketItem {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  justify-items: start;
+  padding: 10px 12px;
+}
+
+.ticketLink {
+  background: none;
+  border: 0;
+  color: var(--brand);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+  padding: 0;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ticketLink:focus-visible {
+  outline: 3px solid var(--brand-line);
+  outline-offset: 2px;
+}
+
+.ticketPageHead {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+
+.ticketPageHead h1,
+.ticketPageHead p {
+  margin: 0;
+}
+
+.ticketTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ticketTags .ticketStatus,
+.ticketQuota {
+  font-size: 13px;
+  padding: 4px 10px;
+}
+
+.ticketQuota {
+  background: var(--rail-red-soft);
+  border-radius: 999px;
+  color: var(--rail-red);
+  font-weight: 800;
+}
+
+.ticketSteps {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ticketSteps li {
+  align-items: center;
+  color: var(--soft);
+  display: grid;
+  flex: 1;
+  font-size: 13px;
+  font-weight: 700;
+  gap: 6px;
+  justify-items: center;
+  position: relative;
+  text-align: center;
+}
+
+/* connector line between steps */
+.ticketSteps li + li::before {
+  background: var(--line);
+  content: "";
+  height: 2px;
+  left: calc(-50% + 18px);
+  position: absolute;
+  right: calc(50% + 18px);
+  top: 13px;
+}
+
+.ticketSteps li[data-state="done"]::before {
+  background: var(--rail-red);
+}
+
+.ticketSteps span {
+  border: 2px solid var(--line-strong);
+  border-radius: 50%;
+  color: #ffffff;
+  display: grid;
+  height: 28px;
+  place-items: center;
+  width: 28px;
+}
+
+.ticketSteps li[data-state="done"] {
+  color: var(--ink);
+}
+
+.ticketSteps li[data-state="done"] span {
+  background: var(--rail-red);
+  border-color: var(--rail-red);
+}
+
+.ticketSteps li[data-state="active"] {
+  color: var(--rail-red);
+}
+
+.ticketSteps li[data-state="active"] span {
+  border-color: var(--rail-red);
+  box-shadow: inset 0 0 0 5px #ffffff;
+  background: var(--rail-red);
+}
+
+.ticketSteps li[data-attention="true"],
+.ticketSteps li[data-attention="true"] span {
+  border-color: var(--amber);
+  color: #8a5a00;
+}
+
+.ticketSteps li[data-attention="true"] span {
+  background: var(--amber);
+}
+
+.ticketNote {
+  background: var(--wash);
+  border-radius: 8px;
+  margin: 16px 0 0;
+  padding: 10px 12px;
+}
+
+.ticketNote[data-status="hold"],
+.ticketNote[data-status="refund"],
+.ticketNote[data-status="waitlist"] {
+  background: var(--warning-wash);
+}
+
+.ticketItem small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.ticketStatus {
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+}
+
+.ticketStatus[data-status="progress"] {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.ticketStatus[data-status="hold"],
+.ticketStatus[data-status="waitlist"],
+.ticketStatus[data-status="refund"] {
+  background: var(--warning-wash);
+  color: #8a5a00;
+}
+
+.ticketStatus[data-status="completed"],
+.ticketStatus[data-status="confirmed"] {
+  background: #e9f7ef;
+  color: #1d7a45;
+}
+
+.ticketStatus[data-status="cancelled"] {
+  background: var(--wash);
+  color: var(--soft);
+}
+
+.ticketEmpty {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progressFab {
+    transition: none;
+  }
+}
+
+.screen {
+  display: grid;
+  gap: 26px;
+}
+
+.screen > *,
+.planGrid > *,
+.journeyExplainer > *,
+.resultsLayout > *,
+.bookingLayout > *,
+.resolutionGrid > *,
+.opsGrid > *,
+.planner,
+.tripComposer,
+.trainCard {
+  min-width: 0;
+}
+
+.planGrid {
+  align-items: stretch;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 0.78fr);
+}
+
+.planner,
+.panel,
+.ticketPanel,
+.disruptionPanel,
+.decisionPanel {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.planner {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  display: grid;
+  gap: 24px;
+}
+
+.plannerIntro {
+  display: grid;
+  gap: 12px;
+}
+
+.tripComposer {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgb(34 34 34 / 0.06);
+  display: grid;
+  gap: 18px;
+  padding: 22px;
+}
+
+.tripComposer:focus-within {
+  border-color: var(--brand-line);
+  box-shadow:
+    0 0 0 3px rgb(33 61 119 / 0.08),
+    0 10px 28px rgb(34 34 34 / 0.08);
+}
+
+.needPanel {
+  display: grid;
+  gap: 12px;
+}
+
+.eyebrow,
+.rankLabel,
+.panelLabel {
+  color: var(--brand);
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: 0;
+  margin: 0;
+}
+
+.pageTitle,
+.headerBlock h1 {
+  font-size: 50px;
+  font-weight: 850;
+  letter-spacing: 0;
+  line-height: 1.02;
+  margin: 0;
+  max-width: 860px;
+}
+
+.lead,
+.headerBlock p,
+.decisionPanel p,
+.disruptionPanel p {
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.58;
+  margin: 0;
+  max-width: 860px;
+}
+
+.searchPanel {
+  align-items: end;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: hidden;
+}
+
+.fieldLabel,
+.queryLabel {
+  color: var(--muted);
+  display: grid;
+  font-size: 14px;
+  font-weight: 750;
+  gap: 8px;
+}
+
+.searchPanel .fieldLabel {
+  border-right: 1px solid var(--line);
+  gap: 3px;
+  padding: 15px 18px;
+}
+
+.searchPanel .fieldLabel:last-child {
+  border-right: 0;
+}
+
+.input,
+.intentBox {
+  color: var(--ink);
+  font: inherit;
+  outline: 0;
+  width: 100%;
+}
+
+.input:focus-visible,
+.intentBox:focus-visible {
+  outline: 2px solid rgb(33 61 119 / 0.28);
+  outline-offset: 2px;
+}
+
+.input {
+  background: transparent;
+  border: 0;
+  font-weight: 750;
+}
+
+.intentBox {
+  background: #fbfcff;
+  border: 1px solid var(--brand-line);
+  border-radius: 8px;
+  line-height: 1.5;
+  min-height: 92px;
+  padding: 14px;
+  resize: vertical;
+}
+
+.buttonRow,
+.statusHelpRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.statusTag {
+  background: #f7f7f7;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 800;
+  padding: 8px 11px;
+}
+
+.preferenceSummary {
+  align-items: baseline;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  padding: 0;
+}
+
+.preferenceSummary span {
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.preferenceSummary strong {
+  color: var(--brand);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.plannerActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.primary,
+.secondary,
+.optionButton,
+.classButton,
+.personaButton {
+  min-height: 44px;
+  scroll-margin-bottom: 96px;
+}
+
+.primary,
+.secondary,
+.optionButton {
+  border-radius: 8px;
+  font-weight: 850;
+  padding: 12px 16px;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.primary {
+  background: var(--brand);
+  border: 1px solid var(--brand);
+  color: #ffffff;
+  justify-self: start;
+}
+
+.primary:hover {
+  background: var(--brand-dark);
+  box-shadow: 0 10px 24px rgb(33 61 119 / 0.18);
+  transform: translateY(-1px);
+}
+
+.secondary,
+.optionButton {
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+}
+
+.secondary:hover,
+.optionButton:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.heroImagePanel {
+  background: transparent;
+  border-radius: 0;
+  display: grid;
+  gap: 12px;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 560px;
+  overflow: visible;
+  position: relative;
+}
+
+.heroImagePanel img,
+.cardImage img,
+.inlineImage {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.tripSlip {
+  background: transparent;
+  color: var(--ink);
+  display: grid;
+  gap: 5px;
+  max-width: 100%;
+  padding: 2px 2px 0;
+  position: static;
+}
+
+.tripSlip span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tripSlip strong {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.heroImagePanel > img {
+  border-radius: 8px;
+  box-shadow: 0 10px 26px rgb(34 34 34 / 0.08);
+}
+
+.journeyExplainer {
+  align-items: start;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr;
+}
+
+.journeySteps {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.journeyStep {
+  align-items: center;
+  background: #ffffff;
+  border-right: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--ink);
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 800;
+  min-height: 76px;
+  padding: 10px;
+}
+
+.journeyStep:last-child {
+  border-right: 0;
+}
+
+.journeyStepIndex {
+  align-items: center;
+  background: var(--night);
+  border-radius: 999px;
+  color: #ffffff;
+  display: inline-flex;
+  font-size: 12px;
+  height: 24px;
+  justify-content: center;
+  width: 24px;
+}
+
+.quickHelpPanel {
+  align-items: start;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  display: grid;
+  gap: 0;
+  padding: 0;
+}
+
+.termGuideButton {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  max-width: 430px;
+  padding: 12px;
+  text-align: left;
+  width: min(100%, 430px);
+}
+
+.termGuideButton:hover {
+  border-color: var(--brand-line);
+  box-shadow: 0 8px 18px rgb(33 61 119 / 0.08);
+}
+
+.termGuideIcon {
+  align-items: center;
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-line);
+  border-radius: 999px;
+  color: var(--brand);
+  display: flex;
+  font-size: 13px;
+  font-weight: 900;
+  height: 30px;
+  justify-content: center;
+  width: 30px;
+}
+
+.termGuideCopy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.termGuideCopy strong {
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.15;
+}
+
+.termGuideCopy span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.termGuideArrow {
+  color: var(--brand);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.headerBlock {
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 10px;
+  padding-bottom: 22px;
+}
+
+.headerBlock h1 {
+  font-size: 42px;
+}
+
+.resultsHero {
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 18px;
+  grid-template-columns: auto minmax(0, 1fr);
+  padding-bottom: 18px;
+}
+
+.routeCapsule {
+  align-items: center;
+  background: #f4f6fa;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  display: grid;
+  justify-items: center;
+  min-width: 188px;
+  padding: 12px 24px;
+}
+
+.routeCapsule strong {
+  color: var(--ink);
+  font-size: 19px;
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+
+.routeCapsule span {
+  color: var(--soft);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.resultsHeroText {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+
+.resultsHeroText h1 {
+  color: var(--ink);
+  font-size: 36px;
+  font-weight: 850;
+  letter-spacing: 0;
+  line-height: 1.04;
+  margin: 0;
+}
+
+.resultsHeroText p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.dateRail {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 2px 0 4px;
+  scrollbar-width: none;
+}
+
+.dateRail::-webkit-scrollbar {
+  display: none;
+}
+
+.dateChip {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--soft);
+  display: grid;
+  flex: 0 0 76px;
+  gap: 1px;
+  justify-items: center;
+  min-height: 78px;
+  padding: 9px 8px;
+}
+
+.dateArrow {
+  align-self: center;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  cursor: pointer;
+  flex: 0 0 36px;
+  font-size: 22px;
+  height: 36px;
+  line-height: 1;
+}
+
+.dateArrow:hover,
+.dateChip:hover {
+  border-color: var(--brand-line);
+}
+
+.dateChip span,
+.dateChip small {
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.dateChip strong {
+  color: var(--ink);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.dateChipActive {
+  background: var(--rail-red);
+  border-color: var(--rail-red);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgb(228 86 76 / 0.2);
+}
+
+.dateChipActive strong,
+.dateChipActive span,
+.dateChipActive small {
+  color: #ffffff;
+}
+
+.summaryRibbon,
+.hubGrid,
+.resolutionGrid,
+.opsGrid,
+.bookingLayout {
+  display: grid;
+  gap: 20px;
+}
+
+.summaryRibbon {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  grid-template-columns: minmax(0, 1.2fr) minmax(150px, 0.5fr) minmax(
+      220px,
+      0.8fr
+    );
+  overflow: hidden;
+}
+
+.summaryRibbon div {
+  border-right: 1px solid var(--line);
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+}
+
+.summaryRibbon div:last-child {
+  border-right: 0;
+}
+
+.summaryRibbon span {
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.summaryRibbon strong {
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.resultsLayout {
+  display: grid;
+  gap: 24px;
+}
+
+.decisionPanel {
+  align-items: center;
+  display: grid;
+  gap: 16px;
+  grid-template-columns:
+    minmax(180px, 0.36fr) minmax(0, 1fr)
+    minmax(280px, 0.48fr);
+  padding: 18px;
+}
+
+.decisionPanel h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.decisionStats {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.metricRow,
+.fareLine,
+.totalLine,
+.passengerRow,
+.fact {
+  align-items: center;
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  padding-top: 12px;
+}
+
+.decisionPanel .metricRow {
+  border-top: 0;
+  display: grid;
+  gap: 4px;
+  padding-top: 0;
+}
+
+.metricRow span,
+.fareLine span,
+.fact span,
+.ticketMeta span,
+.timelineDate,
+.owner {
+  color: var(--soft);
+  font-size: 13px;
+}
+
+.trainList {
+  display: grid;
+  gap: 30px 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.trainCard {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgb(34 34 34 / 0.05);
+  display: grid;
+  gap: 0;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.trainCardRecommended {
+  border-color: var(--brand-line);
+  box-shadow:
+    0 0 0 1px rgb(33 61 119 / 0.1),
+    0 16px 32px rgb(33 61 119 / 0.075);
+}
+
+.trainCardHeader {
+  align-items: center;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  min-width: 0;
+  padding: 14px 16px 12px;
+}
+
+.trainIdentity {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  min-width: 0;
+}
+
+.trainIdentity div {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.trainIdentity h2 {
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.12;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.trainIdentity span:not(.trainNumberBadge) {
+  color: var(--soft);
+  font-size: 12.5px;
+  font-weight: 750;
+}
+
+.trainNumberBadge {
+  background: var(--rail-red);
+  border-radius: 7px;
+  color: #ffffff;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: 14px;
+  font-weight: 850;
+  letter-spacing: 0;
+  line-height: 1;
+  padding: 7px 8px;
+}
+
+.trainNumberBadgeMuted {
+  background: #616965;
+}
+
+.trainHeaderActions {
+  align-items: center;
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+}
+
+.mapButton {
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  display: inline-flex;
+  gap: 5px;
+  height: 32px;
+  justify-content: center;
+  padding: 0 10px;
+}
+
+.mapButton:hover {
+  border-color: var(--brand-line);
+  color: var(--brand);
+}
+
+.mapIcon {
+  display: block;
+  height: 18px;
+  width: 18px;
+}
+
+.mapButton span {
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.cardImage {
+  aspect-ratio: 1 / 0.78;
+  background: #e7ece8;
+  border-radius: 8px;
+  flex: 0 0 86px;
+  height: 68px;
+  overflow: hidden;
+  position: relative;
+  width: 86px;
+}
+
+.saveButton {
+  align-items: center;
+  background: rgb(255 255 255 / 0.92);
+  border: 0;
+  border-radius: 999px;
+  color: var(--ink);
+  display: inline-flex;
+  font-size: 18px;
+  font-weight: 850;
+  height: 34px;
+  justify-content: center;
+  padding: 0;
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  width: 34px;
+}
+
+.trainTopline {
+  align-items: start;
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+}
+
+.trainTopline > div:nth-child(2) {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.trainTopline h2,
+.panel h2,
+.ticketPanel h2,
+.disruptionPanel h2 {
+  font-size: 18px;
+  line-height: 1.18;
+  margin: 3px 0;
+}
+
+.trainTopline p,
+.panel p,
+.timeline p {
+  color: var(--soft);
+  margin: 0;
+}
+
+.reliability {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-line);
+  border-radius: 8px;
+  display: grid;
+  min-width: 72px;
+  padding: 8px 10px;
+  text-align: right;
+}
+
+.reliability strong {
+  font-size: 16px;
+}
+
+.reliability span {
+  color: var(--soft);
+  font-size: 12px;
+}
+
+.routeLine {
+  align-items: center;
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  display: grid;
+  gap: 10px;
+  grid-template-columns: minmax(0, 1fr) minmax(88px, 0.56fr) minmax(0, 1fr);
+  margin: 14px 16px 12px;
+  padding: 13px;
+}
+
+.routeLine div {
+  display: grid;
+  gap: 3px;
+}
+
+.routeLine strong {
+  color: var(--ink);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.routeLine span {
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.routeLine small {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+.timePoint:last-child {
+  justify-items: end;
+  text-align: right;
+}
+
+.track {
+  align-items: center;
+  color: var(--muted);
+  justify-items: center;
+  position: relative;
+  text-align: center;
+}
+
+.track::before {
+  background: var(--line-strong);
+  content: "";
+  height: 1px;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 50%;
+}
+
+.track span {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 850;
+  padding: 4px 8px;
+  position: relative;
+}
+
+.trainMetaLine {
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  justify-content: space-between;
+  margin: 0 16px 12px;
+  padding-bottom: 12px;
+}
+
+.trainSignal {
+  align-items: center;
+  color: var(--muted);
+  display: inline-flex;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.trainSignal strong {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-line);
+  border-radius: 6px;
+  color: var(--brand);
+  font-size: 12px;
+  line-height: 1;
+  padding: 5px 6px;
+}
+
+.trainStatusPill {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-line);
+  border-radius: 999px;
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 850;
+  padding: 6px 9px;
+}
+
+.startFare {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.availabilityPreview {
+  display: grid;
+  gap: 7px;
+  margin: 0 16px 14px;
+}
+
+.previewLabel {
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.availabilityGrid {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.availabilityTile {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.availabilityTile small,
+.availabilityTile span {
+  color: var(--soft);
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.availabilityTile strong {
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.05;
+}
+
+.availabilityTileGood {
+  background: #f4fbf8;
+  border-color: #bde5d7;
+}
+
+.availabilityTileGood strong {
+  color: #087340;
+}
+
+.availabilityTileCaution {
+  background: var(--warning-wash);
+  border-color: #ecd39a;
+}
+
+.availabilityTileCaution strong {
+  color: #916313;
+}
+
+.availabilityTileRisk {
+  background: var(--rail-red-soft);
+  border-color: #f4b9b3;
+}
+
+.availabilityTileRisk strong {
+  color: #c33d35;
+}
+
+.statusHelpRow {
+  align-items: center;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 750;
+  gap: 7px;
+}
+
+.classGrid,
+.ticketMeta,
+.factGrid,
+.optionGrid {
+  display: grid;
+  gap: 10px;
+}
+
+.classGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 16px 14px;
+}
+
+.classGridHeader {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  margin: 0 16px;
+}
+
+.classGridHeader span:first-child {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 850;
+}
+
+.classGridHeader span:last-child {
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.classButton {
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 12px;
+  text-align: left;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    transform 150ms ease;
+}
+
+.classButton:hover {
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+
+.classButton:focus-visible {
+  outline: 3px solid rgb(33 61 119 / 0.22);
+  outline-offset: 2px;
+}
+
+.classButtonGood {
+  background: #f4fbf8;
+  border-color: #bde5d7;
+}
+
+.classButtonCaution {
+  background: #fff8eb;
+  border-color: #ecd39a;
+}
+
+.classButtonRisk {
+  background: #fff2f4;
+  border-color: #f2b9c4;
+}
+
+.classButtonPreferred {
+  border-color: var(--brand);
+  box-shadow: inset 0 0 0 1px var(--brand);
+}
+
+.classCode {
+  color: var(--brand);
+  font-size: 16px;
+  font-weight: 850;
+  line-height: 1;
+}
+
+.classLabel {
+  color: var(--soft);
+  font-size: 11px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.classButton strong {
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.14;
+}
+
+.classFare {
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.1;
+}
+
+.trainPromise {
+  align-items: center;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 13px;
+  gap: 8px;
+  justify-content: space-between;
+  line-height: 1.4;
+  margin: 0 16px 14px;
+  padding-top: 12px;
+}
+
+.inlineHelpLink {
+  background: transparent;
+  border: 0;
+  color: var(--brand);
+  font-size: 13px;
+  font-weight: 850;
+  padding: 0;
+}
+
+.bookingLayout,
+.resolutionGrid {
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 0.64fr);
+}
+
+.bookingHero {
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 156px minmax(0, 1fr);
+  padding-bottom: 24px;
+}
+
+.bookingHero img {
+  aspect-ratio: 1.42 / 1;
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.bookingHero h2,
+.bookingHero p {
+  margin: 0;
+}
+
+.bookingHero h2 {
+  font-size: 24px;
+  line-height: 1.12;
+}
+
+.bookingHero p {
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.bookingBadges,
+.checkoutAssurance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.bookingBadges span,
+.checkoutAssurance span {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-line);
+  border-radius: 999px;
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 850;
+  line-height: 1.2;
+  padding: 7px 10px;
+}
+
+.panel,
+.ticketPanel,
+.disruptionPanel {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+}
+
+.bookingLayout .panel:last-child {
+  position: sticky;
+  top: 164px;
+}
+
+.reservePanel {
+  border-color: #dddddd;
+  box-shadow:
+    rgb(0 0 0 / 0.02) 0 0 0 1px,
+    rgb(0 0 0 / 0.04) 0 2px 6px,
+    rgb(0 0 0 / 0.1) 0 4px 12px;
+}
+
+.sectionTitleRow {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.sectionTitleRow h2,
+.sectionTitleRow h3 {
+  margin: 0;
+}
+
+.passengerList,
+.timeline,
+.serviceChain,
+.cleanList {
+  display: grid;
+  gap: 12px;
+}
+
+.passengerRow {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 15px 0 0;
+}
+
+.passengerList .passengerRow:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.passengerRow div {
+  display: grid;
+  gap: 4px;
+}
+
+.passengerRow span {
+  color: var(--soft);
+  font-size: 14px;
+}
+
+.notice,
+.paymentAlert {
+  border-radius: 8px;
+  line-height: 1.5;
+  padding: 14px;
+}
+
+.notice {
+  background: #f0fbf7;
+  border: 1px solid #c7eadf;
+  color: #075f5a;
+}
+
+.checkoutFacts {
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-top: 14px;
+}
+
+.paymentAlert {
+  background: var(--warning-wash);
+  border: 1px solid #f1d79b;
+  color: #684300;
+  display: grid;
+  gap: 8px;
+}
+
+.paymentAlert .secondary {
+  justify-self: start;
+}
+
+.ticketSummary {
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 4px;
+  padding-bottom: 14px;
+}
+
+.paymentChoice {
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 12px;
+  padding-top: 14px;
+}
+
+.paymentChoiceGrid {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.paymentMethod {
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  min-height: 76px;
+  padding: 11px;
+  text-align: left;
+}
+
+.paymentMethod strong {
+  color: var(--ink);
+}
+
+.paymentMethod span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.paymentMethodActive {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+  box-shadow: inset 0 0 0 1px var(--brand);
+}
+
+.totalLine {
+  font-size: 18px;
+  padding-top: 16px;
+}
+
+.liveUpdateCard {
+  align-items: center;
+  background: #eefaf4;
+  border: 1px solid #c8ead8;
+  border-radius: 8px;
+  display: flex;
+  gap: 18px;
+  justify-content: space-between;
+  padding: 16px 18px;
+}
+
+.liveUpdateCard h2 {
+  color: var(--ink);
+  font-size: 24px;
+  line-height: 1.08;
+  margin: 3px 0;
+}
+
+.liveUpdateCard p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.platformBadge {
+  align-items: center;
+  background: #2ea95a;
+  border-radius: 8px;
+  color: #ffffff;
+  display: grid;
+  gap: 2px;
+  justify-items: center;
+  min-width: 112px;
+  padding: 11px 16px;
+}
+
+.platformBadge span {
+  color: rgb(255 255 255 / 0.86);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.platformBadge strong {
+  font-size: 21px;
+  line-height: 1;
+}
+
+.hubGrid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.82fr) minmax(0, 0.82fr);
+}
+
+.ticketPanel {
+  background: var(--night);
+  color: #ffffff;
+}
+
+.ticketPanel .panelLabel,
+.ticketPanel span {
+  color: #dce7e2;
+}
+
+.ticketMeta {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ticketRouteSummary {
+  align-items: center;
+  background: rgb(255 255 255 / 0.08);
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+}
+
+.ticketRouteSummary div {
+  display: grid;
+  gap: 2px;
+}
+
+.ticketRouteSummary strong {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.ticketRouteSummary span:not(.trainNumberBadge) {
+  color: #dce7e2;
+  font-size: 13px;
+}
+
+.tripStatusStrip {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tripStatusStrip div {
+  background: rgb(255 255 255 / 0.09);
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: 8px;
+  display: grid;
+  gap: 3px;
+  padding: 11px;
+}
+
+.ticketMeta div {
+  border-top: 1px solid rgb(255 255 255 / 0.18);
+  display: grid;
+  gap: 4px;
+  padding-top: 12px;
+}
+
+.ticketActionRow {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ticketActionRow button {
+  background: rgb(255 255 255 / 0.08);
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 850;
+  min-height: 44px;
+  padding: 10px 8px;
+}
+
+.ticketActionRow button:hover {
+  background: rgb(255 255 255 / 0.14);
+}
+
+.cleanList {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hubInsightGrid {
+  display: grid;
+  gap: 10px;
+}
+
+.hubInsightGrid div,
+.refundPathGrid div {
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+}
+
+.hubInsightGrid span,
+.refundPathGrid span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.inlineImage {
+  aspect-ratio: 1.45 / 1;
+  border-radius: 8px;
+}
+
+.statusBoard {
+  background: #f7f8f6;
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  padding: 14px;
+}
+
+.statusBoard strong {
+  font-size: 24px;
+}
+
+.disruptionPanel {
+  align-items: start;
+  border-color: #ffb3c2;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.52fr);
+}
+
+.optionGrid {
+  grid-template-columns: 1fr;
+}
+
+.factGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.refundPath {
+  display: grid;
+  gap: 12px;
+}
+
+.refundPathGrid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.fact {
+  align-items: start;
+  display: grid;
+  gap: 4px;
+  justify-content: stretch;
+}
+
+.timelineItem {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 14px minmax(0, 1fr);
+}
+
+.dot {
+  border-radius: 999px;
+  height: 12px;
+  margin-top: 5px;
+  width: 12px;
+}
+
+.done {
+  background: #07843d;
+}
+
+.active {
+  background: var(--brand);
+}
+
+.waiting {
+  background: var(--amber);
+}
+
+.timelineItem div {
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 4px;
+  padding-bottom: 12px;
+}
+
+.timelineItem:last-child div {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.opsGrid {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 0.8fr) minmax(340px, 1fr);
+}
+
+.queueItem {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+}
+
+.queueItem span {
+  color: var(--soft);
+}
+
+.serviceChain span {
+  border-left: 4px solid var(--teal);
+  padding: 8px 0 8px 12px;
+}
+
+.helpWrap {
+  display: inline-flex;
+  margin-left: 6px;
+  position: relative;
+  vertical-align: middle;
+}
+
+.helpButton {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--ink);
+  display: inline-flex;
+  font-size: 12px;
+  font-weight: 900;
+  height: 22px;
+  justify-content: center;
+  padding: 0;
+  width: 22px;
+}
+
+.ticketPanel .helpButton,
+.tripSlip .helpButton {
+  background: #ffffff;
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.helpTooltip {
+  background: var(--ink);
+  border-radius: 8px;
+  bottom: calc(100% + 10px);
+  box-shadow: 0 12px 32px rgb(15 28 25 / 0.24);
+  color: #ffffff;
+  display: grid;
+  gap: 4px;
+  left: 50%;
+  line-height: 1.35;
+  max-width: 260px;
+  min-width: 220px;
+  opacity: 0;
+  padding: 12px;
+  pointer-events: none;
+  position: absolute;
+  transform: translate(-50%, 8px);
+  transition:
+    opacity 160ms ease,
+    transform 160ms ease;
+  visibility: hidden;
+  z-index: 30;
+}
+
+.helpTooltip span {
+  color: #dce7e2;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.helpButton:hover + .helpTooltip,
+.helpButton:focus-visible + .helpTooltip {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  visibility: visible;
+}
+
+.helpSheetBackdrop {
+  align-items: end;
+  background: rgb(15 28 25 / 0.42);
+  display: grid;
+  inset: 0;
+  padding: 18px 18px max(18px, env(safe-area-inset-bottom));
+  position: fixed;
+  z-index: 40;
+}
+
+.helpSheet {
+  background: #ffffff;
+  border: 1px solid rgb(255 255 255 / 0.72);
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgb(15 28 25 / 0.28);
+  display: grid;
+  gap: 16px;
+  justify-self: center;
+  max-width: 460px;
+  padding: 12px 18px 18px;
+  width: min(100%, 460px);
+}
+
+.helpSheetGrabber {
+  background: var(--line-strong);
+  border-radius: 999px;
+  height: 4px;
+  justify-self: center;
+  width: 48px;
+}
+
+.helpSheetHeader {
+  align-items: start;
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+}
+
+.helpSheetHeader span {
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.helpSheetHeader h2,
+.helpSheet p {
+  margin: 0;
+}
+
+.helpSheetHeader h2 {
+  color: var(--ink);
+  font-size: 28px;
+  line-height: 1.05;
+  margin-top: 8px;
+}
+
+.helpSheet p {
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 14px;
+}
+
+.helpTermList {
+  display: grid;
+  gap: 8px;
+}
+
+.helpTermItem {
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+}
+
+.helpTermItem strong {
+  color: var(--brand);
+  font-size: 15px;
+  line-height: 1.1;
+}
+
+.helpTermItem span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.helpSheetClose {
+  align-items: center;
+  background: #f7f8f6;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  display: inline-flex;
+  flex: 0 0 auto;
+  height: 38px;
+  justify-content: center;
+  padding: 0;
+  width: 38px;
+}
+
+.helpSheetClose:hover {
+  background: var(--brand-soft);
+  border-color: var(--brand-line);
+  color: var(--brand);
+}
+
+.closeIcon {
+  display: block;
+  height: 18px;
+  width: 18px;
+}
+
+.helpSheetPrimary {
+  background: var(--brand);
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 850;
+  min-height: 48px;
+  padding: 12px 16px;
+}
+
+.helpSheetPrimary:hover {
+  background: var(--brand-dark);
+}
+
+.loginBackdrop {
+  align-items: center;
+  background: rgb(15 28 25 / 0.46);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 20px;
+  position: fixed;
+  z-index: 60;
+}
+
+.loginSheet {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 28px 80px rgb(15 28 25 / 0.34);
+  display: grid;
+  gap: 18px;
+  max-width: 720px;
+  padding: 22px;
+  width: min(100%, 720px);
+}
+
+.loginHero {
+  align-items: start;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+
+.loginHero h2,
+.loginHero p {
+  margin: 0;
+}
+
+.loginHero h2 {
+  font-size: 26px;
+  line-height: 1.08;
+  margin-top: 4px;
+}
+
+.loginHero p {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.loginGrid {
+  align-items: start;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.52fr);
+}
+
+.loginForm {
+  display: grid;
+  gap: 12px;
+}
+
+.loginForm label {
+  color: var(--muted);
+  display: grid;
+  font-size: 13px;
+  font-weight: 800;
+  gap: 7px;
+}
+
+.loginInput {
+  background: #fbfcff;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  color: var(--ink);
+  min-height: 46px;
+  outline: 0;
+  padding: 11px 12px;
+}
+
+.loginInput:focus-visible {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgb(33 61 119 / 0.12);
+}
+
+.rememberRow {
+  align-items: center;
+  color: var(--ink) !important;
+  display: flex !important;
+  font-weight: 650 !important;
+  gap: 9px !important;
+}
+
+.rememberRow input {
+  accent-color: var(--brand);
+  height: 16px;
+  width: 16px;
+}
+
+.loginForm .primary {
+  justify-self: stretch;
+  width: 100%;
+}
+
+.loginAssurance {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-line);
+  border-radius: 8px;
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+}
+
+.loginAssurance span {
+  align-items: center;
+  color: var(--brand);
+  display: grid;
+  font-size: 14px;
+  font-weight: 800;
+  gap: 4px;
+  grid-template-columns: 18px minmax(0, 1fr);
+}
+
+.loginAssurance span::before {
+  background: var(--brand);
+  border-radius: 999px;
+  content: "";
+  height: 7px;
+  justify-self: center;
+  width: 7px;
+}
+
+.loginFooter {
+  align-items: center;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  padding-top: 14px;
+}
+
+.loginTextButton {
+  background: transparent;
+  border: 0;
+  color: var(--brand);
+  font-weight: 850;
+  padding: 8px 0;
+}
+
+.onboardingBackdrop {
+  align-items: center;
+  background: rgb(15 28 25 / 0.52);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  overflow: hidden;
+  padding: 24px;
+  position: fixed;
+  z-index: 50;
+}
+
+.onboardingPanel {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 28px 80px rgb(15 28 25 / 0.34);
+  display: grid;
+  gap: 22px;
+  justify-self: center;
+  max-width: 980px;
+  padding: 28px;
+  width: min(100%, 980px);
+}
+
+.onboardingPanel > *,
+.onboardingBody > * {
+  min-width: 0;
+}
+
+.onboardingTop,
+.onboardingFooter {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.closeButton {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  font-weight: 850;
+  padding: 8px;
+}
+
+.onboardingBody {
+  align-items: start;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.42fr);
+}
+
+.onboardingBody h2 {
+  font-size: 38px;
+  letter-spacing: 0;
+  line-height: 1.05;
+  margin: 0 0 12px;
+}
+
+.onboardingBody p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.languageBlock {
+  background: #f7f8f6;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+}
+
+.onboardingSteps,
+.personaGrid,
+.assuranceGrid {
+  display: grid;
+  gap: 12px;
+}
+
+.onboardingSteps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.onboardingStep {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 30px minmax(0, 1fr);
+  padding: 14px;
+}
+
+.onboardingStep span {
+  align-items: center;
+  background: var(--night);
+  border-radius: 999px;
+  color: #ffffff;
+  display: inline-flex;
+  font-weight: 850;
+  height: 30px;
+  justify-content: center;
+  width: 30px;
+}
+
+.onboardingStep p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.personaGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.personaButton {
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  padding: 14px;
+  text-align: left;
+}
+
+.personaButton span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.personaButtonActive {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+  box-shadow: inset 0 0 0 1px var(--brand);
+}
+
+.assuranceGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.assuranceGrid span {
+  background: #f0fbf7;
+  border-left: 4px solid var(--teal);
+  color: #075f5a;
+  font-size: 13px;
+  line-height: 1.35;
+  padding: 10px 12px;
+}
+
+@media (max-width: 1120px) {
+  .headerInner {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    padding: 18px 24px;
+  }
+
+  .headerActions {
+    justify-self: start;
+  }
+
+  .searchBar {
+    margin-inline: 24px;
+  }
+
+  .planGrid,
+  .hubGrid,
+  .opsGrid,
+  .journeyExplainer {
+    grid-template-columns: 1fr;
+  }
+
+  .trainList {
+    grid-template-columns: 1fr;
+  }
+
+  .decisionPanel {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .decisionStats {
+    grid-column: 1 / -1;
+  }
+
+  .heroImagePanel {
+    min-height: 360px;
+  }
+
+  .journeySteps {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .personaGrid,
+  .assuranceGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .siteHeader {
+    position: static;
+  }
+
+  .headerInner {
+    gap: 12px;
+    grid-template-columns: 1fr auto;
+    min-height: 0;
+    padding: 14px 18px 10px;
+  }
+
+  .logoTagline {
+    display: none;
+  }
+
+  .nav {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    display: flex;
+    gap: 8px;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: flex-start;
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 2px 0 4px;
+    scrollbar-width: none;
+    width: 100%;
+  }
+
+  .nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav .navButton:last-child {
+    display: none;
+  }
+
+  .navButton {
+    background: #f7f8f6;
+    border: 1px solid var(--line);
+    flex: 0 0 auto;
+    font-size: 13px;
+    min-height: 36px;
+    padding: 8px 12px;
+  }
+
+  .navButtonActive {
+    background: var(--ink);
+    border-color: var(--ink);
+    box-shadow: none;
+    color: #ffffff;
+  }
+
+  .headerActions {
+    gap: 8px;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .guideButton {
+    min-height: 36px;
+    padding: 8px 12px;
+  }
+
+  .loginButton {
+    min-height: 36px;
+    padding: 8px 12px;
+  }
+
+  .searchBar {
+    border-radius: 8px;
+    box-shadow: none;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 18px 14px;
+  }
+
+  .searchBar button {
+    border-bottom: 1px solid var(--line);
+    min-height: 54px;
+    padding: 10px 14px;
+  }
+
+  .searchAction {
+    align-items: center;
+    grid-column: 1 / -1;
+    height: 42px;
+    justify-content: center;
+    margin: 8px;
+    width: auto;
+  }
+
+  .searchAction::before,
+  .searchAction::after {
+    display: none;
+  }
+
+  .searchActionLabel {
+    color: #ffffff !important;
+    display: inline !important;
+    font-size: 15px !important;
+    font-weight: 850 !important;
+  }
+
+  .main {
+    padding: 18px;
+  }
+
+  .screen {
+    gap: 18px;
+  }
+
+  .headerBlock {
+    gap: 8px;
+    padding-bottom: 16px;
+  }
+
+  .pageTitle,
+  .headerBlock h1 {
+    font-size: 32px;
+    line-height: 1.08;
+    max-width: 680px;
+  }
+
+  .lead,
+  .headerBlock p,
+  .decisionPanel p,
+  .disruptionPanel p {
+    font-size: 16px;
+    line-height: 1.48;
+  }
+
+  .bookingLayout,
+  .resolutionGrid {
+    gap: 14px;
+    grid-template-columns: 1fr;
+  }
+
+  .bookingLayout .panel:last-child {
+    position: static;
+  }
+
+  .planner,
+  .panel,
+  .ticketPanel,
+  .disruptionPanel,
+  .decisionPanel {
+    padding: 16px;
+  }
+
+  .planner {
+    padding: 0;
+  }
+
+  .panel h2,
+  .ticketPanel h2,
+  .disruptionPanel h2 {
+    font-size: 18px;
+  }
+
+  .passengerList {
+    gap: 8px;
+  }
+
+  .passengerRow {
+    border-radius: 0;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .passengerRow strong {
+    font-size: 16px;
+  }
+
+  .passengerRow span {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .statusTag {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+
+  .notice,
+  .paymentAlert {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .ticketSummary {
+    gap: 6px;
+    padding-bottom: 12px;
+  }
+
+  .fareLine,
+  .totalLine {
+    padding-top: 10px;
+  }
+
+  .totalLine {
+    font-size: 16px;
+  }
+
+  .buttonRow {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr;
+  }
+
+  .buttonRow .primary,
+  .buttonRow .secondary {
+    justify-self: stretch;
+    min-height: 46px;
+  }
+
+  .paymentChoiceGrid,
+  .refundPathGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 744px) {
+  .nav {
+    display: none;
+  }
+
+  .siteHeader {
+    padding-bottom: 8px;
+  }
+
+  .product[data-view="plan"] .searchBar {
+    display: none;
+  }
+
+  .searchBar {
+    border-radius: 999px;
+    box-shadow: 0 4px 16px rgb(25 31 30 / 0.12);
+    grid-template-columns: minmax(0, 1fr) 42px;
+    margin: 0 14px;
+    padding: 8px;
+  }
+
+  .mobileSearchPill {
+    border: 0 !important;
+    border-right: 0 !important;
+    display: grid !important;
+    gap: 1px;
+    min-height: 42px !important;
+    padding: 0 12px !important;
+  }
+
+  .mobileSearchPill span {
+    font-size: 14px;
+    font-weight: 850;
+  }
+
+  .mobileSearchPill strong {
+    color: var(--soft);
+    font-size: 12px;
+    font-weight: 650;
+  }
+
+  .searchField {
+    display: none !important;
+  }
+
+  .searchAction {
+    grid-column: auto;
+    height: 42px;
+    margin: 0;
+    width: 42px;
+  }
+
+  .searchAction::before {
+    display: block;
+  }
+
+  .searchAction::after {
+    display: block;
+  }
+
+  .searchActionLabel {
+    display: none !important;
+  }
+}
+
+@media (max-width: 820px) {
+  .headerInner {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .headerActions {
+    justify-content: flex-end;
+    justify-self: end;
+    width: auto;
+  }
+
+  .loginBackdrop {
+    align-items: flex-end;
+    padding: 12px;
+  }
+
+  .loginSheet {
+    max-height: calc(100vh - 24px);
+    max-height: calc(100dvh - 24px);
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .loginGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .pageTitle,
+  .headerBlock h1 {
+    font-size: 30px;
+    line-height: 1.08;
+  }
+
+  .lead,
+  .headerBlock p {
+    font-size: 16px;
+  }
+
+  .resultsHero {
+    border-bottom: 0;
+    gap: 12px;
+    grid-template-columns: 1fr;
+    padding-bottom: 0;
+  }
+
+  .routeCapsule {
+    justify-self: stretch;
+    min-width: 0;
+    padding: 11px 18px;
+  }
+
+  .resultsHeroText {
+    gap: 5px;
+  }
+
+  .resultsHeroText h1 {
+    font-size: 28px;
+  }
+
+  .resultsHeroText p:not(.eyebrow) {
+    font-size: 15px;
+  }
+
+  .dateRail {
+    margin-inline: -2px;
+    padding-bottom: 2px;
+  }
+
+  .dateChip {
+    flex-basis: 68px;
+    min-height: 72px;
+  }
+
+  .liveUpdateCard {
+    align-items: stretch;
+    display: grid;
+    gap: 12px;
+  }
+
+  .liveUpdateCard h2 {
+    font-size: 21px;
+  }
+
+  .platformBadge {
+    align-items: center;
+    grid-template-columns: 1fr auto;
+    justify-items: start;
+    min-width: 0;
+  }
+
+  .searchPanel,
+  .summaryRibbon,
+  .trainList,
+  .classGrid,
+  .checkoutFacts,
+  .bookingLayout,
+  .resolutionGrid,
+  .disruptionPanel,
+  .factGrid,
+  .decisionPanel,
+  .decisionStats,
+  .onboardingBody,
+  .onboardingSteps,
+  .personaGrid,
+  .assuranceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .summaryRibbon {
+    display: none;
+  }
+
+  .decisionPanel {
+    display: none;
+  }
+
+  .searchPanel {
+    border-radius: 8px;
+  }
+
+  .searchPanel .fieldLabel {
+    border-bottom: 1px solid var(--line);
+    border-right: 0;
+  }
+
+  .bookingLayout .panel:last-child {
+    position: static;
+  }
+
+  .journeySteps {
+    background: transparent;
+    border: 0;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+
+  .journeyStep {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    flex: 0 0 118px;
+    min-height: 64px;
+  }
+
+  .journeyStep:last-child {
+    border-right: 1px solid var(--line);
+  }
+
+  .heroImagePanel {
+    min-height: 260px;
+  }
+
+  .classGrid {
+    display: flex;
+    grid-template-columns: none;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+
+  .classGrid::-webkit-scrollbar,
+  .journeySteps::-webkit-scrollbar {
+    display: none;
+  }
+
+  .classButton {
+    flex: 0 0 132px;
+  }
+
+  .routeLine {
+    grid-template-columns: minmax(0, 1fr) minmax(72px, 0.48fr) minmax(0, 1fr);
+  }
+
+  .routeLine strong {
+    font-size: 19px;
+  }
+
+  .trainTopline {
+    display: grid;
+  }
+
+  .trainList {
+    gap: 16px;
+  }
+
+  .trainCardHeader {
+    padding: 11px 12px;
+  }
+
+  .trainIdentity {
+    gap: 8px;
+  }
+
+  .trainIdentity h2 {
+    font-size: 16px;
+  }
+
+  .trainHeaderActions .rankLabel {
+    font-size: 12px;
+  }
+
+  .ticketActionRow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .reliability {
+    text-align: left;
+  }
+
+  .helpButton {
+    font-size: 11px;
+    height: 20px;
+    width: 20px;
+  }
+
+  .onboardingBackdrop {
+    align-items: flex-end;
+    padding: 12px;
+  }
+
+  .onboardingPanel {
+    max-height: calc(100vh - 24px);
+    max-height: calc(100dvh - 24px);
+    gap: 14px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 18px;
+  }
+
+  .onboardingBody h2 {
+    font-size: 25px;
+    line-height: 1.08;
+  }
+
+  .onboardingBody p {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .languageBlock {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .onboardingStep {
+    grid-template-columns: 28px minmax(0, 1fr);
+    padding: 12px;
+  }
+
+  .onboardingStep span {
+    height: 28px;
+    width: 28px;
+  }
+
+  .onboardingSteps,
+  .personaGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 100%;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .onboardingStep {
+    flex: initial;
+  }
+
+  .personaButton {
+    flex: initial;
+  }
+
+  .assuranceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .onboardingFooter {
+    background: #ffffff;
+    border-top: 1px solid var(--line);
+    bottom: -18px;
+    margin: 0 -18px -18px;
+    padding: 12px 18px 18px;
+    position: sticky;
+  }
+
+  .onboardingFooter .primary {
+    justify-self: stretch;
+    width: 100%;
+  }
+
+  .helpTooltip {
+    display: none;
+  }
+
+  .helpSheetBackdrop {
+    padding: 10px 10px max(10px, env(safe-area-inset-bottom));
+  }
+
+  .helpSheet {
+    border-radius: 16px;
+    gap: 14px;
+    padding: 10px 16px 16px;
+  }
+
+  .helpSheetGrabber {
+    width: 54px;
+  }
+
+  .helpSheetHeader h2 {
+    font-size: 26px;
+    margin-top: 6px;
+  }
+
+  .helpSheet p {
+    font-size: 15px;
+    line-height: 1.45;
+    padding: 13px;
+  }
+
+  .helpSheetPrimary {
+    width: 100%;
+  }
+
+  .main {
+    padding-bottom: 88px;
+  }
+
+  .mobileBottomNav {
+    align-items: center;
+    background: rgb(255 255 255 / 0.96);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    bottom: 12px;
+    box-shadow: 0 18px 44px rgb(15 28 25 / 0.18);
+    display: grid;
+    gap: 4px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    left: 12px;
+    padding: 6px;
+    position: fixed;
+    right: 12px;
+    z-index: 35;
+  }
+
+  .product[data-view="plan"] .mobileBottomNav,
+  .product[data-view="compare"] .mobileBottomNav,
+  .product[data-view="booking"] .mobileBottomNav,
+  .product[data-view="hub"] .mobileBottomNav {
+    display: none;
+  }
+
+  .product[data-view="plan"] {
+    min-height: auto;
+  }
+
+  .progressTracker {
+    bottom: 16px;
+    right: 16px;
+  }
+
+  /* lift above the mobile bottom nav where it is shown */
+  .product[data-view="resolution"] .progressTracker,
+  .product[data-view="ops"] .progressTracker,
+  .product[data-view="ticket"] .progressTracker {
+    bottom: 92px;
+  }
+
+  .product[data-view="plan"] .main,
+  .product[data-view="compare"] .main,
+  .product[data-view="booking"] .main,
+  .product[data-view="hub"] .main {
+    padding-bottom: 22px;
+  }
+
+  .mobileBottomNavButton {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    border-radius: 8px;
+    color: var(--muted);
+    display: grid;
+    font-size: 11px;
+    font-weight: 850;
+    gap: 3px;
+    justify-items: center;
+    min-height: 54px;
+    padding: 6px 4px;
+  }
+
+  .mobileBottomNavIcon {
+    align-items: center;
+    background: #f7f8f6;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    display: inline-flex;
+    height: 24px;
+    justify-content: center;
+    width: 24px;
+  }
+
+  .mobileBottomNavSvg {
+    display: block;
+    height: 15px;
+    width: 15px;
+  }
+
+  .mobileBottomNavButtonActive {
+    background: var(--brand);
+    color: #ffffff;
+  }
+
+  .mobileBottomNavButtonActive .mobileBottomNavIcon {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: var(--brand);
+  }
+}
+
+@media (max-width: 520px) {
+  .headerInner {
+    gap: 10px;
+    padding: 12px 14px 10px;
+  }
+
+  .logoMark {
+    height: 34px;
+    width: 56px;
+  }
+
+  .logoText strong {
+    display: grid;
+    font-size: 15px;
+    gap: 1px;
+    line-height: 1;
+  }
+
+  .languageSwitchCompact .languageButton {
+    min-height: 30px;
+    min-width: 30px;
+    padding: 5px 8px;
+  }
+
+  .guideButton {
+    display: none;
+    font-size: 13px;
+    min-height: 32px;
+    padding: 6px 11px;
+  }
+
+  .loginButton {
+    font-size: 13px;
+    gap: 5px;
+    min-height: 32px;
+    padding: 6px 10px;
+  }
+
+  .userIcon {
+    height: 16px;
+    width: 16px;
+  }
+
+  .loginSheet {
+    border-radius: 10px 10px 0 0;
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .loginHero {
+    gap: 11px;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .loginHero h2 {
+    font-size: 22px;
+  }
+
+  .loginHero p {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .loginAssurance {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .loginFooter {
+    display: grid;
+    justify-content: stretch;
+  }
+
+  .navButton {
+    font-size: 13px;
+    min-height: 36px;
+    padding: 8px 14px;
+  }
+
+  .searchBar {
+    margin: 0 14px 14px;
+  }
+
+  .main {
+    padding: 18px 14px 88px;
+  }
+
+  .product[data-view="plan"] .main,
+  .product[data-view="compare"] .main,
+  .product[data-view="booking"] .main,
+  .product[data-view="hub"] .main {
+    padding-bottom: 18px;
+  }
+
+  .pageTitle,
+  .headerBlock h1 {
+    font-size: 31px;
+  }
+
+  .resultsHeroText h1 {
+    font-size: 25px;
+  }
+
+  .routeCapsule strong {
+    font-size: 17px;
+  }
+
+  .routeCapsule span {
+    font-size: 12px;
+  }
+
+  .dateChip {
+    flex-basis: 62px;
+    min-height: 66px;
+    padding: 8px 6px;
+  }
+
+  .dateChip strong {
+    font-size: 20px;
+  }
+
+  .liveUpdateCard {
+    padding: 14px;
+  }
+
+  .platformBadge {
+    padding: 10px 12px;
+  }
+
+  .plannerIntro {
+    gap: 8px;
+  }
+
+  .planner,
+  .panel,
+  .ticketPanel,
+  .disruptionPanel,
+  .decisionPanel {
+    padding: 14px;
+  }
+
+  .planner {
+    padding: 0;
+  }
+
+  .tripComposer {
+    border-radius: 8px;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .searchPanel {
+    border: 0;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    overflow: visible;
+  }
+
+  .searchPanel .fieldLabel {
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    min-height: 76px;
+    padding: 12px;
+  }
+
+  .searchPanel .fieldLabel:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .fieldLabel,
+  .queryLabel {
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .input {
+    font-size: 15px;
+  }
+
+  .needPanel {
+    gap: 10px;
+  }
+
+  .intentBox {
+    font-size: 15px;
+    min-height: 68px;
+    padding: 12px;
+  }
+
+  .preferenceSummary strong {
+    font-size: 13px;
+  }
+
+  .plannerActions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .plannerActions .primary,
+  .plannerActions .secondary {
+    justify-self: stretch;
+    min-height: 46px;
+  }
+
+  .plannerActions .secondary {
+    background: transparent;
+    border: 0;
+    color: var(--brand);
+    min-height: 36px;
+    padding: 6px 10px;
+  }
+
+  .heroImagePanel {
+    gap: 8px;
+    min-height: 0;
+  }
+
+  .heroImagePanel > img {
+    aspect-ratio: 2.35 / 1;
+    height: auto;
+  }
+
+  .tripSlip {
+    gap: 3px;
+    padding-top: 0;
+  }
+
+  .tripSlip span {
+    font-size: 12px;
+  }
+
+  .tripSlip strong {
+    font-size: 17px;
+  }
+
+  .journeyExplainer {
+    gap: 12px;
+  }
+
+  .journeySteps {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    display: grid;
+    gap: 0;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    overflow: hidden;
+    padding-bottom: 0;
+  }
+
+  .journeyStep {
+    border: 0;
+    border-right: 1px solid var(--line);
+    border-radius: 0;
+    gap: 5px;
+    justify-items: center;
+    min-height: 54px;
+    padding: 7px 4px;
+    text-align: center;
+  }
+
+  .journeyStep:last-child {
+    border-right: 0;
+  }
+
+  .journeyStepIndex {
+    font-size: 11px;
+    height: 21px;
+    width: 21px;
+  }
+
+  .termGuideButton {
+    grid-template-columns: 34px minmax(0, 1fr) auto;
+    max-width: none;
+    padding: 10px;
+    width: 100%;
+  }
+
+  .quickHelpPanel {
+    padding: 0;
+  }
+
+  .panel h2,
+  .ticketPanel h2,
+  .disruptionPanel h2 {
+    font-size: 17px;
+  }
+
+  .passengerRow {
+    align-items: start;
+    border-radius: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .notice {
+    color: #075f5a;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .fareLine strong {
+    font-size: 17px;
+  }
+
+  .totalLine {
+    align-items: baseline;
+    font-size: 16px;
+  }
+
+  .totalLine strong {
+    font-size: 20px;
+  }
+
+  .primary,
+  .secondary,
+  .optionButton {
+    padding: 11px 14px;
+  }
+
+  .ticketSummary span {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .trainCard {
+    gap: 0;
+    padding: 0;
+  }
+
+  .trainCardHeader {
+    align-items: start;
+    gap: 8px;
+  }
+
+  .trainHeaderActions {
+    align-items: end;
+    flex-direction: column-reverse;
+    gap: 6px;
+  }
+
+  .mapButton {
+    height: 28px;
+    padding: 0;
+    width: 28px;
+  }
+
+  .mapButton span {
+    display: none;
+  }
+
+  .routeLine {
+    gap: 8px;
+    margin: 12px;
+    padding: 11px;
+  }
+
+  .routeLine small {
+    font-size: 11px;
+  }
+
+  .trainMetaLine,
+  .availabilityPreview,
+  .classGrid,
+  .classGridHeader,
+  .trainPromise {
+    margin-left: 12px;
+    margin-right: 12px;
+  }
+
+  .availabilityGrid {
+    gap: 6px;
+  }
+
+  .availabilityTile {
+    padding: 8px 5px;
+  }
+
+  .availabilityTile strong {
+    font-size: 13px;
+  }
+
+  .classButton {
+    flex: 0 0 calc((100% - 20px) / 3);
+    min-width: 0;
+    padding: 10px 8px;
+  }
+
+  .classButton strong {
+    font-size: 14px;
+  }
+
+  .classFare,
+  .classLabel {
+    font-size: 11px;
+  }
+
+  .classGridHeader {
+    align-items: start;
+    display: grid;
+  }
+
+  .trainPromise {
+    align-items: start;
+    display: grid;
+  }
+
+  .ticketRouteSummary {
+    align-items: start;
+  }
+
+  .ticketActionRow {
+    gap: 7px;
+  }
+
+  .ticketActionRow button {
+    font-size: 12px;
+    min-height: 40px;
+    padding: 8px 5px;
+  }
+
+  .bookingHero {
+    gap: 12px;
+    grid-template-columns: 86px minmax(0, 1fr);
+    padding-bottom: 18px;
+  }
+
+  .bookingHero h2 {
+    font-size: 19px;
+  }
+
+  .bookingHero p {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+}

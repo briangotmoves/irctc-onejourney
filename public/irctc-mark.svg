@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <circle cx="36" cy="36" r="34" fill="#fff"/>
+  <circle cx="36" cy="36" r="33" fill="none" stroke="#e5e7eb"/>
+  <path d="M18 28c7-9 20-12 32-7" fill="none" stroke="#213d77" stroke-linecap="round" stroke-width="6"/>
+  <path d="M54 45c-7 8-20 11-32 6" fill="none" stroke="#213d77" stroke-linecap="round" stroke-width="6"/>
+  <path d="M22 46c-4-3-6-7-6-12 0-7 6-13 14-13h13" fill="none" stroke="#f58220" stroke-linecap="round" stroke-width="5"/>
+  <path d="M46 21h-10m10 0-6-6m6 6-6 6M26 49h10m-10 0 6-6m-6 6 6 6" fill="none" stroke="#213d77" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <text x="36" y="43" text-anchor="middle" fill="#213d77" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="900" letter-spacing=".2">IRCTC</text>
+</svg>
